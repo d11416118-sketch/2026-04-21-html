@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        .wrap{
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+        }
+        .box1 {
+            width: 200px;
+            height: 200px;
+            border: 1px solid gold;
+            background-image: url(./img/dog-img7.png);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .box1:hover {
+            transform: scale(1.2);
+        }
+
+        .box2 {
+            width: 100%;
+            height: 40px;
+            background-color: rgb(95, 158, 160, 0.39);
+            position: absolute;
+            bottom: -38px;
+            left: 0px;
+
+
+
+            transition: bottom 2s;
+        }
+
+        .box2:hover {
+            bottom: 0px;
+            left: 0px;
+        }
+
+        .box2 p {
+            text-align: center;
+            line-height: 40px;
+            color: brown;
+
+        }
+
+        .box2 p a {
+            text-decoration: none;
+
+        }
+
+        .sale {
+            width: 40px;
+            background-color: red;
+            text-align: center;
+            border-radius: 6px;
+            color: white;
+            font-weight: 800;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="box1">
+            <p class="sale">廉售</p>
+            <div class="box2">
+                <p><a href="#">寵物介紹</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
